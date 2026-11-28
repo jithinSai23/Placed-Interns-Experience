@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PLACED – Intern Experience Showcase
 
 A human-designed, corporate editorial section aligned with the official **PLACED** website ([placededu.com](https://placededu.com/)).
@@ -65,3 +66,7 @@ A human-designed, corporate editorial section aligned with the official **PLACED
   - Body description in light blue-grey `#B8C9D8`.
   - Dark navy skill tags with subtle teal border.
   - Uniform size and grid layout across all intern experiences.
+=======
+
+# Placed-Interns-Experience
+>>>>>>> 9296b7accc3aa790ac84bcab2d7ca7efb2a7e331
