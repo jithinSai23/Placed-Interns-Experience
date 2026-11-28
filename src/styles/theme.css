@@ -1,0 +1,277 @@
+/* ==========================================================================
+   PLACED – Brand Design System & Intern Experience Styling
+   Official Brand Palette:
+   - Primary Navy: #052742
+   - Primary Teal: #0DABAE
+   - White:        #FFFFFF
+   - Light Bg:     #F5F9FA
+   - Light Teal:   #E5F5F5
+   - Body Text:    #475569
+   - Muted Text:   #64748B
+   - Borders:      #E2E8F0
+   ========================================================================== */
+
+:root {
+  /* Official Brand Colors */
+  --primary-navy: #052742;
+  --primary-navy-dark: #03192B;
+  --primary-navy-light: #0A3D66;
+  
+  --primary-teal: #0DABAE;
+  --primary-teal-hover: #0B9598;
+  --primary-teal-light: #E5F5F5;
+  --primary-teal-muted: #D1EDED;
+  
+  --white: #FFFFFF;
+  --bg-light: #F5F9FA;
+  --bg-surface: #FFFFFF;
+  --bg-card: #FFFFFF;
+  
+  --text-heading: #052742;
+  --text-body: #475569;
+  --text-muted: #64748B;
+  --text-light: #94A3B8;
+  
+  --border-color: #E2E8F0;
+  --border-subtle: #EEF2F6;
+  --border-teal: #BFE8E9;
+  
+  /* Typography */
+  --font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-full: 9999px;
+  
+  /* Elevation & Shadows (subtle & refined, not heavy or purple) */
+  --shadow-xs: 0 1px 2px rgba(5, 39, 66, 0.04);
+  --shadow-sm: 0 2px 6px rgba(5, 39, 66, 0.05);
+  --shadow-md: 0 4px 16px rgba(5, 39, 66, 0.06), 0 2px 4px rgba(5, 39, 66, 0.03);
+  --shadow-lg: 0 12px 32px rgba(5, 39, 66, 0.08), 0 4px 8px rgba(5, 39, 66, 0.03);
+  --shadow-modal: 0 20px 50px rgba(5, 39, 66, 0.16), 0 6px 16px rgba(5, 39, 66, 0.08);
+
+  /* Layout */
+  --max-width: 1200px;
+  --header-height: 72px;
+  --transition: 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* CSS Reset & Base */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-light);
+  color: var(--text-body);
+  line-height: 1.6;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Typography Hierarchy */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--primary-navy);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 4vw, 3.25rem);
+  letter-spacing: -0.03em;
+}
+
+h2 {
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  letter-spacing: -0.02em;
+}
+
+h3 {
+  font-size: 1.35rem;
+  letter-spacing: -0.015em;
+}
+
+p {
+  color: var(--text-body);
+  font-size: 1rem;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: var(--font-heading);
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-size: 0.95rem;
+  transition: all var(--transition);
+}
+
+input, textarea, select {
+  font-family: var(--font-body);
+}
+
+/* Global Container */
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+/* Section Wrapper */
+.section {
+  padding: 5rem 0;
+}
+
+.section-white {
+  background-color: var(--white);
+}
+
+.section-light {
+  background-color: var(--bg-light);
+}
+
+.section-light-teal {
+  background-color: var(--primary-teal-light);
+}
+
+/* Section Header standard */
+.section-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 3.5rem auto;
+}
+
+.section-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.9rem;
+  background-color: var(--primary-teal-light);
+  color: var(--primary-navy);
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.85rem;
+  border: 1px solid var(--border-teal);
+}
+
+.section-title {
+  color: var(--primary-navy);
+  margin-bottom: 0.85rem;
+}
+
+.section-subtitle {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+/* Common Buttons */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: var(--primary-teal);
+  color: var(--white);
+  padding: 0.75rem 1.45rem;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(13, 171, 174, 0.25);
+  border: 1px solid transparent;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-teal-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(13, 171, 174, 0.35);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: var(--white);
+  color: var(--primary-navy);
+  padding: 0.75rem 1.45rem;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-xs);
+}
+
+.btn-secondary:hover {
+  border-color: var(--primary-teal);
+  color: var(--primary-teal);
+  background-color: var(--primary-teal-light);
+  transform: translateY(-1px);
+}
+
+.btn-navy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: var(--primary-navy);
+  color: var(--white);
+  padding: 0.75rem 1.45rem;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(5, 39, 66, 0.2);
+}
+
+.btn-navy:hover {
+  background-color: var(--primary-navy-light);
+  transform: translateY(-1px);
+}
+
+/* Sample Badge Note */
+.sample-badge-pill {
+  font-size: 0.68rem;
+  padding: 0.2rem 0.55rem;
+  background-color: #F1F5F9;
+  color: var(--text-muted);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-full);
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
